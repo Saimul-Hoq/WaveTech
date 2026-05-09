@@ -1,0 +1,254 @@
+@import "tailwindcss";
+
+
+
+.inter-font{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+h1 {
+    font-size: clamp(2rem, 6vw, 3.75rem);  
+    font-weight: 800;
+    color: white;
+}
+
+h2{
+    font-size: clamp(1.5rem, 5vw, 3rem);
+    font-weight: 700;
+    color: white;
+}
+
+h3{
+    font-size: clamp(1rem, 4vw, 1.5rem);
+    font-weight: 700;
+    color: white;
+}
+h4{
+    font-size: clamp(3rem, 7vw, 4.5rem);
+    font-weight: 900;
+    color: white;
+}
+
+
+p,a{
+    font-size: clamp(0.75rem, 2vw, 1rem);
+    color: white;
+    line-height: 1.5rem;    
+}
+
+
+.menu{
+    display: none;
+}
+
+.navbar{
+    background-color: #1A0B2E;
+    padding-top: 1.5vw;
+}
+
+.wave{
+    background: linear-gradient(20deg, #F7E93F 0%, #FB09B4 51%, #9100F8 100% );
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+
+.btn{
+    font-size: clamp(0.8rem, 1.75vw, 1.125rem);
+    color: white;
+    font-weight: 600;
+    padding: 0.75em 1.25em;
+    background: linear-gradient(45deg, #F7E93F 0%, #FB09B4 51%, #9100F8 100% );
+    border-radius: 25px;
+}
+.btn:hover{
+    background: linear-gradient(315deg, #F7E93F 0%, #FB09B4 51%, #9100F8 100% );
+    font-weight: 800;
+    font-size: clamp(0.87rem, 1.85vw, 1.25rem);
+}
+
+.navbar a:hover{
+    font-size: 1.15rem;
+    background: linear-gradient(20deg, #F7E93F 0%, #FB09B4 51%, #9100F8 100% );
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+#login-button:hover{
+    background: transparent;
+    /* -webkit-text-fill-color: white; */
+}
+
+.hero{
+    background-image: url('./assets/hero-bg.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    padding-top: 4rem;
+    padding-left: 10vw;
+    padding-right: 10vw;
+}
+.circle-container{
+    position: relative;
+    display: inline-block;
+    width: clamp(180px, 35vw, 400px);
+}
+.hero-circle{
+    width: 100%;
+}
+.microphone{
+    position: absolute;
+    width: 40%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.new{
+    position: absolute;
+    background-color: #00FF88;
+    color: #1A0B2E;
+    border-radius: 24px;
+    font-weight: 700;
+    padding: 3px 10px;
+    left: 85%;
+    top: 15%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 16px #00FF88;
+
+}
+
+.subscribe{
+    background: transparent;
+    color: #00FF88;
+    border: 2px solid #00FF88;
+}
+
+.about{
+    background-color: #1A0B2E;
+    /* padding-inline: 15vw;
+    padding-bottom: 5vw; */
+    padding: 3vw 12vw;
+}
+
+.achievement h2{
+    color: #00FF88;
+}
+
+.why{
+    background-color: #230E3D;
+    padding: 6vw 10vw;
+}
+.why-card{
+    background-color: #351165;
+    padding: 3vw;
+    border-radius: 20px;
+    display: grid;
+    align-items: center;
+}
+
+
+.feature{
+    background-color: #1A0B2E;
+    padding: 5vw 15vw;
+}
+
+.feature-card{
+    background-color: #250D44;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    max-width: 380px;
+    margin: 0 auto;
+}
+.feature .card-content{
+    padding: 0 15px 20px 15px;
+}
+.video-link{
+    width: 100%;
+    aspect-ratio: 16/9;
+}
+.time{
+    color: #00FF88;
+}
+
+
+
+.host{
+    background-color: #1A0B2E;
+    padding: 3vw 10vw 5vw;
+}
+.host-container{
+    background-color: #351165;
+    border-radius: 20px;
+    padding: 2vw;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+}
+.host-img{
+    width: clamp(150px, 12vw, 250px);
+    height: clamp(150px, 12vw, 250px);
+    flex-shrink: 0;
+}
+
+.host-icons img{
+    object-fit: contain;
+    border: 1px solid white;
+    padding: 7px;
+    border-radius: 50%;
+    
+}
+
+footer{
+    background-image: url('./assets/footer-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 7vw 10vw;
+
+}
+
+
+@media screen and (max-width: 576px) {
+    .why-card-container{
+        grid-template-columns: 1fr;
+    }
+    .why-card{
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+    .about-achievements{
+        grid-template-columns: repeat(2, 1fr);
+    }
+   
+    .navbar .btn, a{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    .feature-card-container{
+        grid-template-columns: 1fr;
+    }
+    .host-container{
+        flex-direction: column;
+        text-align: center;
+    }
+    .host-icons{
+        justify-content: center;
+    }
+    .footer-icon-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+
