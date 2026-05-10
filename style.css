@@ -79,7 +79,7 @@ p,a{
     -webkit-text-fill-color: transparent;
     -webkit-background-clip: text;
 }
-#login-button:hover{
+.login-button:hover{
     background: transparent;
     /* -webkit-text-fill-color: white; */
 }
@@ -229,8 +229,8 @@ footer{
         grid-template-columns: repeat(2, 1fr);
     }
    
-    .navbar .btn, a{
-        display: none;
+    .navbar .login-button, a{
+        /* display: none; */
     }
     .menu{
         display: block;
